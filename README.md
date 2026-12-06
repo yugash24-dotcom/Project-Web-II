@@ -70,14 +70,14 @@ kasir_minimarket/
 ### 1. Halaman Daftar Barang (`index.php`)
 Menampilkan tabel inventaris barang lengkap dengan kode produk, nama, harga jual, dan sisa stok.
 
-![Halaman Daftar Barang](screenshots/daftar-barang.png)
+<img width="1920" height="1080" alt="Screenshot (99)" src="https://github.com/user-attachments/assets/5fd282a2-57df-4eec-941b-57e161a636f4" />
 
 ### 2. Halaman Tambah Barang (`tambah_barang.php`)
 Formulir untuk mendaftarkan produk baru ke dalam database minimarket.
 
-![Halaman Tambah Barang](screenshots/tambah-barang.png)
+<img width="1920" height="1080" alt="Screenshot (100)" src="https://github.com/user-attachments/assets/c21ee5e4-5ece-465c-87c1-e5b73b1eae00" />
 
 ### 3. Halaman Transaksi Kasir (`transaksi.php`)
 Antarmuka kasir utama untuk memilih barang, mengatur jumlah pembelian, menghitung kembalian otomatis, dan mencetak struk transaksi.
 
-![Halaman Transaksi Kasir](screenshots/transaksi-kasir.png)
+<img width="1920" height="1080" alt="Screenshot (101)" src="https://github.com/user-attachments/assets/d1b26779-8052-4197-8488-2a58b2b952ff" />

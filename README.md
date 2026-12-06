@@ -57,23 +57,23 @@ penggajian_terbaru/
 
 ### 1. Halaman Login (`index.php`)
 Antarmuka masuk menggunakan ID Karyawan numerik dan kata sandi, dilengkapi tombol menuju halaman pendaftaran akun baru.
-![Halaman Login](screenshots/login.png)
+<img width="1920" height="1080" alt="Screenshot (112)" src="https://github.com/user-attachments/assets/f5f10e8d-36b5-4de5-93a9-092e64aa6b47" />
 
 ### 2. Form Pendaftaran Karyawan Baru (`form_tambah_karyawan.php`)
 Menampilkan ID karyawan otomatis berikutnya (`00006`) dan kolom gaji pokok serta tunjangan yang menyesuaikan pilihan jabatan.
-![Pendaftaran Karyawan Baru](screenshots/register.png)
+<img width="1920" height="1080" alt="Screenshot (113)" src="https://github.com/user-attachments/assets/c8b4bb01-916a-4d84-9c0f-0268ddfe9663" />
 
 ### 3. Dashboard - Daftar Karyawan (`dashboard.php`)
 Menampilkan kartu ringkasan statistik di bagian atas dan tabel daftar seluruh karyawan aktif beserta tombol aksi hapus bagi akun yang memiliki hak akses.
-![Dashboard Daftar Karyawan](screenshots/dashboard_karyawan.png)
+<img width="1920" height="1080" alt="Screenshot (114)" src="https://github.com/user-attachments/assets/9a6b35e0-5cd5-4bad-8249-fbe51eae1969" />
 
 ### 4. Dashboard - Proses Penggajian (`dashboard.php?menu=proses-penggajian`)
 Formulir untuk memilih karyawan, menentukan tanggal penggajian, dan memasukkan nominal potongan gaji.
-![Proses Penggajian](screenshots/proses_gaji.png)
+<img width="1920" height="1080" alt="Screenshot (115)" src="https://github.com/user-attachments/assets/ea218bb6-6ea3-45e4-bfce-ab2f707b1267" />
 
 ### 5. Dashboard - Riwayat Penggajian (`dashboard.php?menu=riwayat-penggajian`)
 Menampilkan catatan transaksi penggajian yang telah diproses lengkap dengan tombol **Cetak Slip** dan **Hapus**.
-![Riwayat Penggajian](screenshots/riwayat_gaji.png)
+<img width="1920" height="1080" alt="Screenshot (116)" src="https://github.com/user-attachments/assets/b2b8783f-92e7-4aed-be26-bda46bf12f9d" />
 
 ---
 
